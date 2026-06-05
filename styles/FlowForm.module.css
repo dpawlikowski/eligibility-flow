@@ -1,0 +1,28 @@
+/* Layout-specific styling for the wizard that Chakra props don't cover
+   cleanly. Chakra handles the components; this handles the shell. */
+
+.wizard {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.stepLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #2c7a7b; /* teal.600 */
+}
+
+.stepCount {
+  font-size: 0.8rem;
+  color: #718096; /* gray.500 */
+  font-variant-numeric: tabular-nums;
+}
